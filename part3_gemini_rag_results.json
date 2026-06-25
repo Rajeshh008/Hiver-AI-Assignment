@@ -1,0 +1,70 @@
+[
+  {
+    "query": "How do I configure automations in Hiver?",
+    "retrieved": [
+      {
+        "id": "automation_setup.txt",
+        "text": "Title: How to Configure Automations in Hiver\n\nAutomations in Hiver help teams reduce manual effort by automatically performing actions when certain conditions are met. You can use automations to assign emails, update statuses, apply tags, trigger workflows, and more.\n\nTo configure automations in Hiver:\n\nGo to the Hiver Admin Panel and click on Automations.\n\nClick Create Automation Rule.\n\nSelect the trigger condition, such as When a new email arrives or When status changes.\n\nAdd conditions to filter which emails the automation should apply to (e.g., subject contains \u201cRefund\u201d, email is tagged \u201cPriority\u201d).\n\nChoose the action you want to perform:\n\nAssign email to a specific user\n\nChange status (Open \u2192 Pending)\n\nApply tags automatically\n\nCreate tasks\n\nAdd notes or reminders\n\nClick Save Rule.\n\nYou can edit or disable automation rules at any time from the Automations dashboard.\nIf an automation is not working, ensure that:\n\nRule conditions match the incoming emails,\n\nThe rule is enabled,\n\nNo other rule overrides it.",
+        "score": 0.8959947655314769
+      },
+      {
+        "id": "csat_troubleshooting.txt",
+        "text": "Title: Why CSAT Scores May Not Appear in Hiver\n\nCSAT (Customer Satisfaction) scores in Hiver are generated when customers submit feedback through CSAT surveys sent after conversations are resolved. If the CSAT score is not appearing, there are a few possible causes.\n\nCommon reasons why CSAT may not appear:\n\nCSAT surveys are disabled\nGo to the Admin Panel \u2192 CSAT Settings and ensure that CSAT surveys are turned ON.\n\nConversations are not being marked as Resolved\nCSAT surveys are only sent when a conversation moves to the Resolved status.\nIf conversations remain Open/Pending, no survey is sent.\n\nEmail replies are not reaching the CSAT mailbox\nEnsure the CSAT response address is correctly configured and has permission to receive replies.\n\nRecent responses may still be syncing\nCSAT reports usually refresh within a few minutes. During peak usage, this may take slightly longer.\n\nSurvey delivery issues\nIf customers do not receive the survey email, the CSAT score will not be generated.\nReview your email deliverability or spam settings.\n\nIf CSAT still does not appear, regenerate the CSAT configuration or contact Hiver support for verification of survey logs.",
+        "score": 0.7727081736282244
+      }
+    ],
+    "confidence": 89.6,
+    "answer": "```json\n{\n  \"answer\": \"To configure automations in Hiver, navigate to the Hiver Admin Panel and select 'Automations'. From there, click on 'Create Automation Rule'. You will then need to choose a trigger condition, add conditions to filter the emails, and select the action you want the automation to perform, such as assigning an email or changing its status. Finally, click 'Save Rule' to activate the automation.\",\n  \"sources\": [\"automation_setup.txt\"],\n  \"confidence\": 100\n}\n```"
+  },
+  {
+    "query": "Why is CSAT not appearing?",
+    "retrieved": [
+      {
+        "id": "csat_troubleshooting.txt",
+        "text": "Title: Why CSAT Scores May Not Appear in Hiver\n\nCSAT (Customer Satisfaction) scores in Hiver are generated when customers submit feedback through CSAT surveys sent after conversations are resolved. If the CSAT score is not appearing, there are a few possible causes.\n\nCommon reasons why CSAT may not appear:\n\nCSAT surveys are disabled\nGo to the Admin Panel \u2192 CSAT Settings and ensure that CSAT surveys are turned ON.\n\nConversations are not being marked as Resolved\nCSAT surveys are only sent when a conversation moves to the Resolved status.\nIf conversations remain Open/Pending, no survey is sent.\n\nEmail replies are not reaching the CSAT mailbox\nEnsure the CSAT response address is correctly configured and has permission to receive replies.\n\nRecent responses may still be syncing\nCSAT reports usually refresh within a few minutes. During peak usage, this may take slightly longer.\n\nSurvey delivery issues\nIf customers do not receive the survey email, the CSAT score will not be generated.\nReview your email deliverability or spam settings.\n\nIf CSAT still does not appear, regenerate the CSAT configuration or contact Hiver support for verification of survey logs.",
+        "score": 0.801498371141752
+      },
+      {
+        "id": "automation_setup.txt",
+        "text": "Title: How to Configure Automations in Hiver\n\nAutomations in Hiver help teams reduce manual effort by automatically performing actions when certain conditions are met. You can use automations to assign emails, update statuses, apply tags, trigger workflows, and more.\n\nTo configure automations in Hiver:\n\nGo to the Hiver Admin Panel and click on Automations.\n\nClick Create Automation Rule.\n\nSelect the trigger condition, such as When a new email arrives or When status changes.\n\nAdd conditions to filter which emails the automation should apply to (e.g., subject contains \u201cRefund\u201d, email is tagged \u201cPriority\u201d).\n\nChoose the action you want to perform:\n\nAssign email to a specific user\n\nChange status (Open \u2192 Pending)\n\nApply tags automatically\n\nCreate tasks\n\nAdd notes or reminders\n\nClick Save Rule.\n\nYou can edit or disable automation rules at any time from the Automations dashboard.\nIf an automation is not working, ensure that:\n\nRule conditions match the incoming emails,\n\nThe rule is enabled,\n\nNo other rule overrides it.",
+        "score": 0.6425952547840577
+      }
+    ],
+    "confidence": 80.15,
+    "answer": "```json\n{\n  \"answer\": \"CSAT scores may not appear if CSAT surveys are disabled in the Admin Panel or if conversations are not being marked as 'Resolved'. Other reasons include email replies not reaching the CSAT mailbox, recent responses still syncing, or issues with survey delivery preventing customers from receiving the email. If the problem persists, regenerating the CSAT configuration or contacting Hiver support is recommended.\",\n  \"sources\": [\"csat_troubleshooting.txt\"],\n  \"confidence\": 100\n}\n```"
+  },
+  {
+    "query": "How can I assign emails automatically?",
+    "retrieved": [
+      {
+        "id": "automation_setup.txt",
+        "text": "Title: How to Configure Automations in Hiver\n\nAutomations in Hiver help teams reduce manual effort by automatically performing actions when certain conditions are met. You can use automations to assign emails, update statuses, apply tags, trigger workflows, and more.\n\nTo configure automations in Hiver:\n\nGo to the Hiver Admin Panel and click on Automations.\n\nClick Create Automation Rule.\n\nSelect the trigger condition, such as When a new email arrives or When status changes.\n\nAdd conditions to filter which emails the automation should apply to (e.g., subject contains \u201cRefund\u201d, email is tagged \u201cPriority\u201d).\n\nChoose the action you want to perform:\n\nAssign email to a specific user\n\nChange status (Open \u2192 Pending)\n\nApply tags automatically\n\nCreate tasks\n\nAdd notes or reminders\n\nClick Save Rule.\n\nYou can edit or disable automation rules at any time from the Automations dashboard.\nIf an automation is not working, ensure that:\n\nRule conditions match the incoming emails,\n\nThe rule is enabled,\n\nNo other rule overrides it.",
+        "score": 0.8252386592550677
+      },
+      {
+        "id": "csat_troubleshooting.txt",
+        "text": "Title: Why CSAT Scores May Not Appear in Hiver\n\nCSAT (Customer Satisfaction) scores in Hiver are generated when customers submit feedback through CSAT surveys sent after conversations are resolved. If the CSAT score is not appearing, there are a few possible causes.\n\nCommon reasons why CSAT may not appear:\n\nCSAT surveys are disabled\nGo to the Admin Panel \u2192 CSAT Settings and ensure that CSAT surveys are turned ON.\n\nConversations are not being marked as Resolved\nCSAT surveys are only sent when a conversation moves to the Resolved status.\nIf conversations remain Open/Pending, no survey is sent.\n\nEmail replies are not reaching the CSAT mailbox\nEnsure the CSAT response address is correctly configured and has permission to receive replies.\n\nRecent responses may still be syncing\nCSAT reports usually refresh within a few minutes. During peak usage, this may take slightly longer.\n\nSurvey delivery issues\nIf customers do not receive the survey email, the CSAT score will not be generated.\nReview your email deliverability or spam settings.\n\nIf CSAT still does not appear, regenerate the CSAT configuration or contact Hiver support for verification of survey logs.",
+        "score": 0.7191658622703113
+      }
+    ],
+    "confidence": 82.52,
+    "answer": "```json\n{\n  \"answer\": \"You can assign emails automatically in Hiver by configuring automation rules. Go to the Hiver Admin Panel, click on Automations, and then select \\\"Create Automation Rule\\\". You'll need to choose a trigger condition (e.g., when a new email arrives) and then select \\\"Assign email to a specific user\\\" as the action you want to perform. Finally, save the rule.\",\n  \"sources\": [\"automation_setup.txt\"],\n  \"confidence\": 100\n}\n```"
+  },
+  {
+    "query": "How do I enable CSAT surveys?",
+    "retrieved": [
+      {
+        "id": "csat_troubleshooting.txt",
+        "text": "Title: Why CSAT Scores May Not Appear in Hiver\n\nCSAT (Customer Satisfaction) scores in Hiver are generated when customers submit feedback through CSAT surveys sent after conversations are resolved. If the CSAT score is not appearing, there are a few possible causes.\n\nCommon reasons why CSAT may not appear:\n\nCSAT surveys are disabled\nGo to the Admin Panel \u2192 CSAT Settings and ensure that CSAT surveys are turned ON.\n\nConversations are not being marked as Resolved\nCSAT surveys are only sent when a conversation moves to the Resolved status.\nIf conversations remain Open/Pending, no survey is sent.\n\nEmail replies are not reaching the CSAT mailbox\nEnsure the CSAT response address is correctly configured and has permission to receive replies.\n\nRecent responses may still be syncing\nCSAT reports usually refresh within a few minutes. During peak usage, this may take slightly longer.\n\nSurvey delivery issues\nIf customers do not receive the survey email, the CSAT score will not be generated.\nReview your email deliverability or spam settings.\n\nIf CSAT still does not appear, regenerate the CSAT configuration or contact Hiver support for verification of survey logs.",
+        "score": 0.8201496396296731
+      },
+      {
+        "id": "automation_setup.txt",
+        "text": "Title: How to Configure Automations in Hiver\n\nAutomations in Hiver help teams reduce manual effort by automatically performing actions when certain conditions are met. You can use automations to assign emails, update statuses, apply tags, trigger workflows, and more.\n\nTo configure automations in Hiver:\n\nGo to the Hiver Admin Panel and click on Automations.\n\nClick Create Automation Rule.\n\nSelect the trigger condition, such as When a new email arrives or When status changes.\n\nAdd conditions to filter which emails the automation should apply to (e.g., subject contains \u201cRefund\u201d, email is tagged \u201cPriority\u201d).\n\nChoose the action you want to perform:\n\nAssign email to a specific user\n\nChange status (Open \u2192 Pending)\n\nApply tags automatically\n\nCreate tasks\n\nAdd notes or reminders\n\nClick Save Rule.\n\nYou can edit or disable automation rules at any time from the Automations dashboard.\nIf an automation is not working, ensure that:\n\nRule conditions match the incoming emails,\n\nThe rule is enabled,\n\nNo other rule overrides it.",
+        "score": 0.6971704054162503
+      }
+    ],
+    "confidence": 82.01,
+    "answer": "```json\n{\n  \"answer\": \"To enable CSAT surveys in Hiver, you need to go to the Admin Panel. From there, navigate to the CSAT Settings. Ensure that CSAT surveys are turned ON within these settings.\",\n  \"sources\": [\"csat_troubleshooting.txt\"],\n  \"confidence\": 100\n}\n```"
+  }
+]
